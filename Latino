@@ -2518,6 +2518,27 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️ᴱˣᵀᴿᴱᴹᴬᴛv  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0km AYM SPORTS | LAT Mexico 480ᴾ (01)
+http://38.65.175.84:8000/play/a0km/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0km AYM SPORTS | LAT Mexico 480ᴾ (02)
+http://38.65.175.84:8000/play/a0km/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0km AYM SPORTS | LAT Mexico 480ᴾ (03)
+http://38.65.175.84:8000/play/a0km/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0mk AYM SPORTS | LAT Mexico 720ᴾ (01)
+http://38.65.175.84:8000/play/a0mk/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0mk AYM SPORTS | LAT Mexico 720ᴾ (02)
+http://38.65.175.84:8000/play/a0mk/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0mk AYM SPORTS | LAT Mexico 720ᴾ (03)
+http://38.65.175.84:8000/play/a0mk/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0la AZTECA 7 | LAT Mexico 1080ᴾ (01)
+http://38.65.175.84:8000/play/a0la/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0la AZTECA 7 | LAT Mexico 1080ᴾ (02)
+http://38.65.175.84:8000/play/a0la/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0la AZTECA 7 | LAT Mexico 1080ᴾ (03)
+http://38.65.175.84:8000/play/a0la/index.mpd
+
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇲🇽⚽ AZTECA 7 MX ʜᴅ (opt1)
 https://tvnow.best/api/stream/Babyboymdm5@gmail.com/Melon/livetv.epg/azteca.7.mx.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇲🇽⚽ AZTECA 7 MX ʜᴅ (opt2)
@@ -2642,6 +2663,10 @@ https://streamer1.nexgen.bz/TBN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️BibleMoviesᵀᵛ  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a069 CDN DEPORTES | 480p (01)
+http://168.196.127.137:6001/play/a069/index.m3u8
+
+
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☆ CARIBBEAN : ESPN (opt1)
 http://mains.services/live/507Vej3h3S/4632273/a2a80367-b6fc-46b0-9007-e6cf9089669e.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☆ CARIBBEAN : ESPN (opt2)
@@ -2669,6 +2694,13 @@ http://mains.services/live/507Vej3h3S/4632273/2e4d0a83-3886-4b02-a851-63d9a0b3f2
 http://mains.services/live/507Vej3h3S/4632273/2e4d0a83-3886-4b02-a851-63d9a0b3f2fe.ts
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☆ CARIBBEAN : RUSH 2 (opt3)
 http://mains.services/live/507Vej3h3S/4632273/2e4d0a83-3886-4b02-a851-63d9a0b3f2fe.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0cm CLARO SPORTS | LAT South 480ᴾ (01)
+http://38.65.175.84:8000/play/a0cm/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0cm CLARO SPORTS | LAT South 480ᴾ (02)
+http://38.65.175.84:8000/play/a0cm/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0cm CLARO SPORTS | LAT South 480ᴾ (03)
+http://38.65.175.84:8000/play/a0cm/index.mpd
 
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸⚽ CARACOL CO ʜᴅ2 | 720ᴾ (optt1) 
@@ -2795,6 +2827,10 @@ http://alfa.7057460.xyz:2095/live/omarceja/MOC3om8611c7j/7378.ts
 https://streamer1.nexgen.bz/TBN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️BibleMoviesᵀᵛ  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a073 DEPORTES TVC TELEVICENTRO | HN 480p (01)
+http://168.196.127.137:6001/play/a073/index.m3u8
+
 
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DirecTV_Sports_Latin_America_%282018%29.png/512px-DirecTV_Sports_Latin_America_%282018%29.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸* DIRECTV D SPORTS URUGUAY *HD (opt1)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1834.m3u8
@@ -2963,7 +2999,12 @@ https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️ᴱˣᵀᴿᴱᴹᴬᴛv  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 
-
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a063 ECDF | LAT 720ᴾ (01)
+http://45.224.96.220:18000/play/a063/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a063 ECDF | LAT 720ᴾ (02)
+http://45.224.96.220:18000/play/a063/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a063 ECDF | LAT 720ᴾ (03)
+http://45.224.96.220:18000/play/a063/index.m3u8
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸* SP | ELEVEN SPORTS | DAZN 1
 http://xdplay.tv:8080/dannyrx15/jvgKdjsjKC/2048.ts
@@ -3191,6 +3232,46 @@ https://streaming.onnethn.com/ESPN_4/mono.m3u8
 https://streaming.onnethn.com/ESPN_4/playlist.mpd
 
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kf ESPN 4 | LAT Mexico 480ᴾ (01)
+http://38.65.175.84:8000/play/a0kf/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kf ESPN 4 | LAT Mexico 480ᴾ (02)
+http://38.65.175.84:8000/play/a0kf/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kf ESPN 4 | LAT Mexico 480ᴾ (03)
+http://38.65.175.84:8000/play/a0kf/index.mpd
+
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a036 ESPN | LAT 480ᴾ
+http://45.171.64.30:6060/play/a036/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a037 ESPN 2 | LAT 480ᴾ
+http://45.171.64.30:6060/play/a037/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a01m ESPN 3 | LATAM 720ᴾ
+http://38.87.224.19:2220/play/a01m/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a090 ESPN 2 MX | 1080p
+http://168.196.127.137:6001/play/a090/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a091 ESPN 3 MX | 1080p
+http://168.196.127.137:6001/play/a091/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a092 ESPN 6 | 1080p
+http://168.196.127.137:6001/play/a092/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05k ESPN | MX CENTAM 1080ᴾ
+http://45.171.64.30:6060/play/a05k/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05l ESPN 2 | MX CENTAM 1080ᴾ
+http://45.171.64.30:6060/play/a05l/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05m ESPN 3 | MX CENTAM 1080ᴾ
+http://45.171.64.30:6060/play/a05m/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05p ESPN 4 | MX CENTAM 1080ᴾ
+http://45.171.64.30:6060/play/a05p/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05n ESPN 6 | LATAM 1080ᴾ
+http://45.171.64.30:6060/play/a05n/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05o ESPN 6 | LATAM 480ᴾ
+http://45.171.64.30:6060/play/a05o/index.m3u8
+
+
+
 
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a02q ESPN | LAT 720p x
 http://181.78.14.26:4000/play/a02q/index.m3u8
@@ -3306,7 +3387,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8
 
 
 
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🏀SPORTS🌐WORLD🎾",✝️ᴛʙɴᵀᵛ  🇪🇸 ESPN🥊Disney+ LAT. 🇺🇸  ⭐🌎 SPORTS📺WORLD 🌎⭐
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🏀SPORTS🌐WORLD🎾",✝️ᴛʙɴᵀᵛ  🇪🇸 ESPN🥊Disney+ LATAM. 🇺🇸  ⭐🌎 SPORTS📺WORLD 🌎⭐
 https://streamer1.nexgen.bz/TBN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️BibleMoviesᵀᵛ 38.134.250 🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
@@ -3329,8 +3410,30 @@ http://38.134.250.110:8000/play/a018/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/ESPN_Premium_logo.svg/960px-ESPN_Premium_logo.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸Ⓜ² ESPN PREMIUM | ARG LATAM 1080ᴾ
 http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a00q ESPN D+ | LAT 720ᴾ
+http://38.134.250.110:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a00r ESPN 2 D+ | LAT 720ᴾ
+http://38.134.250.110:8000/play/a00r/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a015 ESPN 3 D+ | LAT 720ᴾ
+http://38.134.250.110:8000/play/a015/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a00s ESPN 4 D+ | LAT 720ᴾ
+http://38.134.250.110:8000/play/a00s/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01a ESPN 5 D+ | LAT 720ᴾ
+http://38.134.250.110:8000/play/a01a/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a017 ESPN 6 D+ | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a017/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a018 ESPN 7 D+ | LAT 1080ᴾ
+http://38.134.250.110:8000/play/a018/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0ao ESPN PREMIUM | LAT 1080ᴾ
 http://158.172.155.130:8000/play/a0ao/index.m3u8
+
+
+
+
+
 
 
 
@@ -3538,6 +3641,13 @@ https://streaming.onnethn.com/FOX/index.m3u8
 https://streaming.onnethn.com/FOX/mono.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² FOX Central TigoSports | CENTAM 720ᴾ (04)
 https://streaming.onnethn.com/FOX/playlist.mpd
+
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a03g FOX Central TigoSports | CENTAM 1080ᴾ (01)
+http://45.171.64.30:6060/play/a03g/index.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a03g FOX Central TigoSports | CENTAM 1080ᴾ (02)
+http://45.171.64.30:6060/play/a03g/index.m4s
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/FOX_wordmark.svg/960px-FOX_wordmark.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a03g FOX Central TigoSports | CENTAM 1080ᴾ (03)
+http://45.171.64.30:6060/play/a03g/index.mpd
 
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/MJzuRAN.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a052 FOX | 365 TSN Tigo Sports CENTAM 1080ᴾ (01)
@@ -3814,10 +3924,23 @@ https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ ᶜᴬᴺᴬᴸFubo Sports Network | 1080ᴾ
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (01)
+http://38.65.175.84:8000/play/a0kr/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (02)
+http://38.65.175.84:8000/play/a0kr/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (03)
+http://38.65.175.84:8000/play/a0kr/index.mpd
 
-#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2018/10/fox-sports-logo.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸☑ ᶜᴬᴺᴬᴸFox Sports en Espanol | 720ᴾ
+
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸1552 FOX SPORTS | LAT South 1080ᴾ (01)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸1552 FOX SPORTS | LAT South 1080ᴾ (02)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8
+
+
+#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2018/10/fox-sports-logo.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸☑ ᶜᴬᴺᴬᴸFox Sports en Espanol | 720ᴾ (01)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2018/10/fox-sports-logo.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸☑ ᶜᴬᴺᴬᴸFox Sports en Espanol | 720ᴾ
+#EXTINF:-1 tvg-logo="https://logodownload.org/wp-content/uploads/2018/10/fox-sports-logo.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸☑ ᶜᴬᴺᴬᴸFox Sports en Espanol | 720ᴾ 902)
 https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8
 
 
@@ -3934,6 +4057,11 @@ https://stream1.sersat.com/hls/garagetv.m3u8
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/1169992187314167808/TeabGtEB_200x200.jpg" tvg-name="Garage TV Argentina" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸☑ Garage TV Argentina
 https://stream1.sersat.com/hls/garagetv.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kz GOLF CHHANNEL | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0kz/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a090 GOLF CHANNEL | LAT 480ᴾ
+http://38.224.231.176:8000/play/a090/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/9MxlzJK.png" group-title="🏀SPORTS🌐WORLD🎾",✝️ᴛʙɴᵀᵛ  🇪🇸 GOLF 🇺🇸  ⭐🌎 PGA📺WORLD 🌎⭐
 https://streamer1.nexgen.bz/TBN/index.m3u8
@@ -4292,14 +4420,36 @@ https://streamer1.nexgen.bz/TBN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️BibleMoviesᵀᵛ  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE (01)
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (01)
 http://190.93.224.42/LIGA-1-MAX/index.m3u8
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE (02)
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (02)
 http://190.93.224.42/LIGA-1-MAX/index.mpd
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE (03)
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (03)
 http://190.93.224.42/LIGA-1-MAX/playlist.m3u8
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE (04)
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (04)
+http://190.93.224.42/LIGA-1-MAX/playlist.mpd
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (05)
+http://190.93.224.42/LIGA-1-MAX/mono.m3u8
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (06)
+http://190.93.224.42/LIGA-1-MAX/mono.mpd
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① LIGA-1-MAX PE 1080ᴾ (07)
 http://190.93.224.42/LIGA-1-MAX/mono.ts
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a001 Liga1 MAX | PE LATAM 1080ᴾ (01)
+http://38.87.224.19:2220/play/a001/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a001 Liga1 MAX | PE LATAM 1080ᴾ (02)
+http://38.87.224.19:2220/play/a001/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a001 Liga1 MAX | PE LATAM 1080ᴾ (03)
+http://38.87.224.19:2220/play/a001/index.mpd
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a002 Liga1 | PE LATAM 1080ᴾ (01)
+http://38.87.224.19:2220/play/a002/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a002 Liga1 | PE LATAM 1080ᴾ (02)
+http://38.87.224.19:2220/play/a002/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a002 Liga1 | PE LATAM 1080ᴾ (03)
+http://38.87.224.19:2220/play/a002/index.mpd
+
+
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇵🇪*ᴸᴵᴳᴬ ¹ MOVISTAR DEPORTES PERU *HD (01)
 http://xdgo.live:8080/live/dannyrx15/jvgKdjsjKC/1827.ts
@@ -4593,6 +4743,12 @@ https://nhl-firetv.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NHLNetwork.us" tvg-logo="https://i.imgur.com/UNZ8bef.png" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ ᶜᴬᴺᴬᴸNHL | 1080ᴾ
 https://nhl-firetv.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kk NHL NETWORK | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0kk/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kj NBA TV | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0kj/index.m3u8
+
+
 #EXTINF:-1 tvg-id=“Nba.us" tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸Ⓜ² NBA_USA | 1080ᴾ
 http://23.237.104.106:8080/USA_NBA/index.m3u8
 #EXTINF:-1 tvg-id=“Nesn.us" tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸Ⓜ² NESN_NEW_ENGLAND_SPORTS_NETWORK_USA | 720ᴾ
@@ -4673,6 +4829,9 @@ http://190.93.224.42/OVACION/index.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① OVACION PE (02)
 http://190.93.224.42/OVACION/index.mpd
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a01n OVACION TV | PE LATAM 1080ᴾ
+http://38.87.224.19:2220/play/a01n/index.m3u8
+
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸ⓕ379 OUTSIDE TV |DOC (opt1)
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=379
@@ -4692,6 +4851,8 @@ https://streamer1.nexgen.bz/TBN/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️BibleMoviesᵀᵛ  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0ku PX SPORTS | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0ku/index.m3u8
 
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾”,☆PL : POLSAT SPORT EXTRA HD
@@ -5059,6 +5220,13 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=12153
 https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/6QgGvH7.png" group-title="🏀SPORTS🌐WORLD🎾",✝️ᴱˣᵀᴿᴱᴹᴬᴛv  🇨🇭🙏🏻 Rᴇʟᴏᴀd Pʟᴀyʟɪsᴛ Daily 🙏🏻🇨🇭
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05i SKY SPORTS LALIGA | LATAM 720ᴾ (01)
+http://45.171.64.30:6060/play/a05i/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05i SKY SPORTS LALIGA | LATAM 720ᴾ (02)
+http://45.171.64.30:6060/play/a05i/index.m4s
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a05i SKY SPORTS LALIGA | LATAM 720ᴾ (03)
+http://45.171.64.30:6060/play/a05i/index.mpd
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾”,🇺🇸☆ FRCAN : SUPER ECRAN 2
 http://mains.services/live/507Vej3h3S/4632273/e74b0c40-ecb1-4a0c-818e-c3e92131bb29.m3u
@@ -5551,6 +5719,26 @@ http://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracespor
 #EXTINF:-1 tvg-id="TraceSportStars.fr" tvg-logo="https://i.imgur.com/FabFP5A.png" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ Trace Sport Stars (1080p) [Geo-blocked]
 http://tracesportstars-samsunges.amagi.tv/hls/amagi_hls_data_samsunguk-tracesport-samsungspain/CDN/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a094 TD+ MAS CR | LAT 1080ᴾ
+http://38.224.231.176:8000/play/a094/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a095 TD+2 MAS CR | LAT 1080ᴾ
+http://38.224.231.176:8000/play/a095/index.m3u8
+
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0mj TVC DEPORTES | LAT Mexico 1080ᴾ
+http://38.65.175.84:8000/play/a0mj/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kl TVC DEPORTES | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0kl/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kw TyC SPORTS | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0kw/index.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0ky TRACE SPORTS & STARS | LAT Mexico 480ᴾ
+http://38.65.175.84:8000/play/a0ky/index.m3u8
+
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸60 TyC Sports | AR LAT South 1080ᴾ (01)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/60.m3u8
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸60 TyC Sports | AR LAT South 1080ᴾ (02)
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/60.m3u8
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① TNT-SPORTS-2 (01)
 http://190.93.224.42/TNT-SPORTS-2/index.m3u8
@@ -5566,6 +5754,9 @@ http://190.93.224.42/TNT-SPORTS/index.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① TNT-SPORTS (02)
 http://190.93.224.42/TNT-SPORTS/playlist.m3u8
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a023 TNT SPORTS | LAT 480ᴾ
+http://38.224.231.176:8000/play/a023/index.m3u8
+
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² TNT_SPORTS PREMIUM ARG | LAT 1080ᴾ
 https://streaming.onnethn.com/TNT_SPORTS/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² TNT_SPORTS PREMIUM ARG | LAT 1080ᴾ
@@ -5575,11 +5766,11 @@ https://streaming.onnethn.com/TNT_SPORTS/mono.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² TNT_SPORTS PREMIUM ARG | LAT 1080ᴾ
 https://streaming.onnethn.com/TNT_SPORTS/playlist.mpd
 
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-Logohboplus2019.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² TNT SPORTS | ARG LATAM 720ᴾ (01)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-Logohboplus2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸Ⓜ² TNT SPORTS | ARG LATAM 720ᴾ (01)
 http://45.134.141.161:2200/ARG/TNT/index.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-Logohboplus2019.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² TNT SPORTS | ARG LATAM 720ᴾ (02)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-Logohboplus2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸Ⓜ² TNT SPORTS | ARG LATAM 720ᴾ (02)
 http://45.134.141.161:2200/ARG/TNT/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-Logohboplus2019.svg.png" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇺🇸Ⓜ² TNT SPORTS | ARG LATAM 720ᴾ (03)
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-Logohboplus2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇺🇸Ⓜ² TNT SPORTS | ARG LATAM 720ᴾ (03)
 http://45.134.141.161:2200/ARG/TNT/mono.m3u8
 
 
@@ -5883,6 +6074,20 @@ https://streamer1.nexgen.bz/TELEMUNDO/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² TELEMUNDO 51 EAST | NBC 6 | 1080ᴾ (03)
 https://streamer1.nexgen.bz/TELEMUNDO/index.mpd
 
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (01)
+http://45.5.117.57:8200/play/a058/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (02)
+http://45.5.117.57:8200/play/a058/index.m4s
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (03)
+http://45.5.117.57:8200/play/a058/index.mpd
+
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (01)
+http://45.5.117.57:8900/play/a058/index.m3u8
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (02)
+http://45.5.117.57:8900/play/a058/index.m4s
+#EXTINF:-1 tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a058 TELEMUNDO WEST | 1080ᴾ (03)
+http://45.5.117.57:8900/play/a058/index.mpd
+
 
 #EXTINF:-1 tvg-id="WKAQDT1.pr" tvg-logo="https://i.imgur.com/DVASpQj.png" group-title="🏀SPORTS🌐WORLD🎾",🇵🇷☑ TELEMUNDO PR | WKAQ-DT1 (1080p)
 https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master.m3u8
@@ -6044,6 +6249,10 @@ http://190.93.224.42/UNIVISION/index.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸① UNIVISION (02)
 http://190.93.224.42/UNIVISION/index.mpd
 
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a04u UNIVISION | LATAM 480ᴾ
+http://45.171.64.30:6060/play/a04u/index.m3u8
+
+
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² UNIVISION | LAT 720ᴾ (01)
 https://streaming.onnethn.com/UNIVISION/playlist.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸◉² UNIVISION | LAT 720ᴾ (02)
@@ -6120,6 +6329,13 @@ http://138.121.15.230:9002/UNIVISION/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸Ⓜ² UNIVISION | LATAM 1080ᴾ (03)
 http://138.121.15.230:9002/UNIVISION/mono.m3u8
 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸Ⓜ² USA NETWORK | LATAM 1080ᴾ (01)
+http://138.121.15.230:9002/USA/index.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸Ⓜ² USA NETWORK | LATAM 1080ᴾ (02)
+http://138.121.15.230:9002/USA/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/960px-Logo_Univision_2019.svg.png" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸Ⓜ² USA NETWORK | LATAM 1080ᴾ (03)
+http://138.121.15.230:9002/USA/mono.m3u8
+
 
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾”,🇪🇸☆ LATINO : NBC UNIVERSO
@@ -6171,16 +6387,6 @@ http://mains.services/live/507Vej3h3S/4632273/6e66d980-9ec2-4c02-8d88-21675888d0
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾”,🇪🇸☆ LATINO: UNIVISION 45 (KXLN) HOUSTON TEXAS
 http://mains.services/live/507Vej3h3S/4632273/f0a3ae40-f2f9-4b30-8315-5b7e2b2bb373.m3u
 
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸ᵛᶦᵖ NBC UNIVERSO hd
-http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸ᵛᶦᵖ NBC UNIVERSO hd
-http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
-
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ USA Network East (hd)
-http://190.11.225.124:5000/live/usa_hd/playlist.m3u8
-#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ USA Network East (hd)
-http://190.11.225.124:5000/live/usa_hd/playlist.m3u8
-
 
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",☆ UNIVISION (opt1)
 http://mains.best:2086/3003556325/2772007/101212
@@ -6189,6 +6395,15 @@ http://mains.services:2086/507Vej3h3S/4632273/101212
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",☆ UNIVISION (opt3)
 http://mains.services:2086/640939802963/IDC01478!/101212
 
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸ᵛᶦᵖ NBC UNIVERSO hd
+http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇪🇸ᵛᶦᵖ NBC UNIVERSO hd
+http://190.11.225.124:5000/live/universo_hd/playlist.m3u8
+
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ USA Network East (hd)
+http://190.11.225.124:5000/live/usa_hd/playlist.m3u8
+#EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ USA Network East (hd)
+http://190.11.225.124:5000/live/usa_hd/playlist.m3u8
 
 
 
