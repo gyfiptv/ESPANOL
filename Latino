@@ -3419,7 +3419,7 @@ http://38.134.250.110:8000/play/a00r/index.m3u8
 http://38.134.250.110:8000/play/a015/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a00s ESPN 4 D+ | LAT 720ᴾ
 http://38.134.250.110:8000/play/a00s/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a01a ESPN 5 D+ | LAT 720ᴾ
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a01a ESPN 5 D+ | LAT 720ᴾ
 http://38.134.250.110:8000/play/a01a/index.m3u8
 #EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a017 ESPN 6 D+ | LAT 1080ᴾ
 http://38.134.250.110:8000/play/a017/index.m3u8
@@ -3924,11 +3924,11 @@ https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 #EXTINF:-1 group-title="🏀SPORTS🌐WORLD🎾",🇺🇸☑ ᶜᴬᴺᴬᴸFubo Sports Network | 1080ᴾ
 https://dnf08l6u6uxnz.cloudfront.net/master.m3u8
 
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (01)
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (01)
 http://38.65.175.84:8000/play/a0kr/index.m3u8
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (02)
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (02)
 http://38.65.175.84:8000/play/a0kr/index.m4s
-#EXTINF:-1 tvg-logo="" group-title="📺ᴛvᴾᴸᵁˢ🇺🇸wᴏʀʟd🇪🇸",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (03)
+#EXTINF:-1 tvg-logo="" group-title="🏀SPORTS🌐WORLD🎾",🇪🇸a0kr FIGHT BOX | LAT Mexico 480ᴾ (03)
 http://38.65.175.84:8000/play/a0kr/index.mpd
 
 
